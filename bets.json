@@ -686,5 +686,21 @@
    "line_max": -3,
    "worst": -120
   }
+ },
+ {
+  "league": "nfl",
+  "date": "20261129",
+  "id": "401873091",
+  "kind": "under",
+  "line": 41.5,
+  "units": 1.5,
+  "win": 1.33,
+  "book": "Novig",
+  "key": "nfl-401873091-NFL windy under",
+  "status": "placed",
+  "check": {
+   "worst": -120,
+   "note": "Wind forecast must still be 10 to 15 mph"
+  }
  }
 ]
