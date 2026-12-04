@@ -702,5 +702,56 @@
    "worst": -120,
    "note": "Wind forecast must still be 10 to 15 mph"
   }
+ },
+ {
+  "league": "cfb",
+  "date": "20261205",
+  "id": "401858318",
+  "kind": "spread",
+  "team": "MIA",
+  "line": -2.5,
+  "units": 1.0,
+  "win": 0.82,
+  "book": "Novig",
+  "key": "cfb-401858318-CFB Ranked Matchup",
+  "status": "placed",
+  "check": {
+   "line_max": -3,
+   "worst": -120
+  }
+ },
+ {
+  "league": "cfb",
+  "date": "20261205",
+  "id": "401869545",
+  "kind": "spread",
+  "team": "UGA",
+  "line": -7.5,
+  "units": 1.0,
+  "win": 0.89,
+  "book": "Novig",
+  "key": "cfb-401869545-CFB Ranked Matchup",
+  "status": "placed",
+  "check": {
+   "line_max": -3,
+   "worst": -120
+  }
+ },
+ {
+  "league": "cfb",
+  "date": "20261205",
+  "id": "401869534",
+  "kind": "spread",
+  "team": "IU",
+  "line": -14.0,
+  "units": 1.0,
+  "win": 0.91,
+  "book": "Best price",
+  "key": "cfb-401869534-CFB Ranked Matchup",
+  "status": "placed",
+  "check": {
+   "line_max": -3,
+   "worst": -120
+  }
  }
 ]
