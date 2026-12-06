@@ -753,5 +753,37 @@
    "line_max": -3,
    "worst": -120
   }
+ },
+ {
+  "league": "nfl",
+  "date": "20261206",
+  "id": "401873097",
+  "kind": "under",
+  "line": 39.5,
+  "units": 1.5,
+  "win": 1.44,
+  "book": "Novig",
+  "key": "nfl-401873097-NFL windy under",
+  "status": "placed",
+  "check": {
+   "worst": -120,
+   "note": "Wind forecast must still be 10 to 15 mph"
+  }
+ },
+ {
+  "league": "nfl",
+  "date": "20261206",
+  "id": "401873107",
+  "kind": "under",
+  "line": 36.5,
+  "units": 1.5,
+  "win": 1.38,
+  "book": "Novig",
+  "key": "nfl-401873107-NFL windy under",
+  "status": "placed",
+  "check": {
+   "worst": -120,
+   "note": "Wind forecast must still be 10 to 15 mph"
+  }
  }
 ]
