@@ -785,5 +785,21 @@
    "worst": -120,
    "note": "Wind forecast must still be 10 to 15 mph"
   }
+ },
+ {
+  "league": "nfl",
+  "date": "20261207",
+  "id": "401873108",
+  "kind": "under",
+  "line": 51.5,
+  "units": 1.5,
+  "win": 1.44,
+  "book": "Novig",
+  "key": "nfl-401873108-NFL windy under",
+  "status": "placed",
+  "check": {
+   "worst": -120,
+   "note": "Wind forecast must still be 10 to 15 mph"
+  }
  }
 ]
