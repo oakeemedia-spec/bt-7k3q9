@@ -833,5 +833,21 @@
    "worst": -130,
    "note": "Enter each team's normal spread, before the 6 points"
   }
+ },
+ {
+  "league": "nfl",
+  "date": "20261221",
+  "id": "401873139",
+  "kind": "under",
+  "line": 36.5,
+  "units": 1.5,
+  "win": 1.53,
+  "book": "Novig",
+  "key": "nfl-401873139-NFL windy under",
+  "status": "placed",
+  "check": {
+   "worst": -120,
+   "note": "Wind forecast must still be 10 to 15 mph"
+  }
  }
 ]
